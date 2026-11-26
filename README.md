@@ -75,7 +75,7 @@ I build things that actually run — complaint-monitoring dashboards, multi-agen
 | Skill | Level |
 |---|---|
 | **OAuth 2.0 & OpenID Connect** | Solid — mechanics, vulnerabilities, and exploitation |
-| **TryHackMe** | Top 20% globally |
+| **TryHackMe** | Top 15% globally |
 | **Password cracking** (John the Ripper — CLI + Johnny) | Working |
 | **SQL Injection (SQLi)** | Basic functional knowledge |
 | **Cross site scripting (XSS)** | Basic functional knowledge |
