@@ -25,7 +25,7 @@ I've built things that actually run (complaint-monitoring dashboards, multi-agen
 | [**MediRoza Black-Box Web Pentest**](https://github.com/iamarrushvirsingh-ops/NETWORKWALKS-B084-WK4-Real-pentest-report) | Authorized, VDP-style pentest of a hospital website: SQL-injection login bypass, database backup exposed via `robots.txt`, weak passwords on patient PDF reports, patient login over plain HTTP. Each scored with CVSS v3.1 (9.8, 9.1, 7.5, 6.5) in a public report | Burp Suite, Nmap, Subfinder, httpx, WhatWeb, wafw00f |
 | **Complaint Hub** (Smart India Hackathon) | AICTE complaint-monitoring dashboard: case lifecycle, overlap detection, deadline alerts, CSV reporting | Flask, SQLite, Flask-Login, Chart.js, pandas, APScheduler |
 | **PreClass** | Just-in-Time Learning Engine: turns a dense lecture PDF into a 3-card prep brief in ~1.5s using 3 parallel AI agents | Python, Streamlit, pypdf, Gemini API, ThreadPoolExecutor |
-| [**Portfolio Site**](https://iamarrushvirsingh-ops.github.io/Portfolio-site/) | Interactive pixel-art portfolio: click around my room. Live on GitHub Pages | HTML, CSS, JavaScript |
+| [**Portfolio Site**](https://iamarrushvirsingh-ops.github.io/Portfolio-site/) | Interactive pixel-art portfolio: click around my room. Live on GitHub Pages | Static site, GitHub Pages |
 
 **NetworkWalks lab reports:**
 [Lab setup](https://github.com/iamarrushvirsingh-ops/NETWORKWALKS-B084-WK1-PM1-CYBERSECURITY-LAB-SETUP) ·
@@ -61,9 +61,7 @@ I've built things that actually run (complaint-monitoring dashboards, multi-agen
 | **Flask** | Intermediate | Full apps: auth, ORM models, templating, scheduled jobs, reporting |
 | **SQLite / SQL** | Working | Relational schema design for a multi-entity case-tracking system |
 | **Bash scripting** | Basic | Automating recon and lab tasks |
-| **Jinja2 + Bootstrap** | Working | Server-rendered UI, custom theming |
 | **FastAPI** | Learning | Chosen backend for the PreClass scale-up |
-| **JavaScript / Next.js** | Learning | Comfortable consuming libraries like Chart.js; building out from there |
 
 ### AI & LLM Engineering
 
@@ -165,8 +163,10 @@ I've built things that actually run (complaint-monitoring dashboards, multi-agen
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iamarrushvirsingh-ops&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iamarrushvirsingh-ops&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamarrushvirsingh-ops&theme=tokyonight)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamarrushvirsingh-ops&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=iamarrushvirsingh-ops&theme=tokyonight)
 
 ---
 
